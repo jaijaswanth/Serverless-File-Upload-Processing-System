@@ -1,0 +1,5 @@
+{
+  "name": "Serverless File Processor",
+  "description": "A serverless file upload and processing system dashboard with real-time status tracking.",
+  "requestFramePermissions": []
+}
